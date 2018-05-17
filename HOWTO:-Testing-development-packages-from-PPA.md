@@ -13,4 +13,4 @@ Additional features in nginx-extras:
 3. http-geoip2
 4. tls-1.3*
 
-*: Please note that in Ubuntu 16.04, OpenSSL 1.1.1 is not yet made available, so that TLSv1.3 is not supported.
+\* Please note that in Ubuntu 16.04, OpenSSL 1.1.1 is not yet made available, so that TLSv1.3 is not supported.
