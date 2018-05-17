@@ -5,7 +5,7 @@ sudo add-apt-repository ppa:lemp-sh/beta
 sudo apt-get update
 ```
 
-Then use `sudo apt-get install lemp-sh` to install the packages from this PPA, dependencies will be satisfied from either the distribution's main repository, or from this PPA if an appropriate update is required for some package to work correctly.
+Then use `sudo apt-get install lempsh` to install the packages from this PPA, dependencies will be satisfied from either the distribution's main repository, or from this PPA if an appropriate update is required for some package to work correctly.
 
 Additional features in nginx-extras:
 1. ct
